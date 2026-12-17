@@ -1,4 +1,5 @@
-﻿#include <iostream>
+﻿// Клименко ДО, вариант 10
+#include <iostream>
 #include <cmath>
 #include <limits>
 using namespace std;
